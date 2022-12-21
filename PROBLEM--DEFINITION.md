@@ -1,6 +1,9 @@
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+1.NEED STATEMENT:
+
+Most of the time farmers are facing the crop loss from animals and birds. so  we came up with the idea of setting up the scare crow which  may assure  less damage to the crop. 
+
+
+1.1 QUESTION AND ANSWERS 
 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
@@ -25,6 +28,5 @@
 19 |   |   |   |   |  
 20 |   |   |   |   |  
 
-<!--EndFragment-->
-</body>
-</html>
+
+
