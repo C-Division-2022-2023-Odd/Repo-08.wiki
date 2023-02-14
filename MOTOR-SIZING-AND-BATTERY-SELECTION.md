@@ -21,6 +21,10 @@ Current=2*650=1300
 Arduino=50mA
 
 Total Current=1300+50
+=1350
+
+
+
 Multiplying by safety factor=1350*1.2
 =1620mA=1.62A
 
