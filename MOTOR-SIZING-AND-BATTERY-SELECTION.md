@@ -17,12 +17,11 @@ T=9.172Nm^2
 # Battery Sizing
 
 Motor
-Current=2*650=1300
+Current=2*650=1300mA
 Arduino=50mA
 
 Total Current=1300+50
-=1350
-
+=1350mA
 
 
 Multiplying by safety factor=1350*1.2
