@@ -1,5 +1,6 @@
-Acrylic Sheet=1.17
-v=l*b
+Acrylic Sheet=1.17cm
+
+v=l x b
  =20*4
  =80cm²
 
