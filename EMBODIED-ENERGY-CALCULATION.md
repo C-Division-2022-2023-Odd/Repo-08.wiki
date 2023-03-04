@@ -1,5 +1,11 @@
 |Consumables|Specification as per BOM|Qty|Total|Unit Embodied Energy|Total Embodied Energy|
 |-----|------|-----|-----|------|-------|
 
-||Length(m)|width(m)|Thickness(m)|Volume(m)|Weight(kg)|Volume|Weight|MJ/m|MJ/kg|MJ|
-|-|-|-|-|-|-|-|-|-|-|-|
+|Consumables|Length(m)|width(m)|Thickness(m)|Volume(m)|Weight(kg)|Qty|Volume|Weight|MJ/m|MJ/kg|MJ|
+|-|-|-|-|-|-|-|-|-|-|-|-|
+|Foam Sheet(Body)|0.4|0.125|0.007|||3
+|Foam Sheet(Head)|0.15|0.15|0.005|||6
+|Acrylic Sheet|0.4|0.15|0.005|||1
+|Nylon Rod|0.18||0.008|||1
+|L Clamp||||||16
+|Nuts & Bolts
