@@ -1,7 +1,7 @@
 |Consumables|Specification as per BOM|Qty|Total|Unit Embodied Energy|Total Embodied Energy|
 |-----|------|-----|-----|------|-------|
 
-|Consumables|Length(m)|width(m)|Thickness(m)|Volume(m)|Weight(kg)|Qty|Volume|Weight|MJ/m|MJ/kg|MJ|
+|Consumables|Length(m)|Width(m)|Thickness(m)|Volume(m)|Weight(kg)|Qty|Volume|Weight|MJ/m|MJ/kg|MJ|
 |-|-|-|-|-|-|-|-|-|-|-|-|
 |Foam Sheet(Body)|0.4|0.125|0.007|||3
 |Foam Sheet(Head)|0.15|0.15|0.005|||6
