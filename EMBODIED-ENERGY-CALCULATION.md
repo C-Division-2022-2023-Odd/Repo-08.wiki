@@ -1,11 +1,12 @@
 |Consumables|Specification as per BOM|Qty|Total|Unit Embodied Energy|Total Embodied Energy
 |-----|------|-----|-----|------|-------|
 
-|Consumables|Length(m)|Width(m)|Thickness(m)|Diameter(m)|Volume(m³)|Weight(kg)|Qty|Volume(m³)|Weight|MJ/m|MJ/kg|MJ
+|Consumables|Length(m)|Width(m)|Thickness(m)|Diameter(m)|Volume(m³)|Weight(kg)|Qty|Volume(m³)|Weight|MJ/m³|MJ/kg|MJ
 |-|-|-|-|-|-|-|-|-|-|-|-|-|
-|Foam Sheet(Body)|0.4|0.125|0.007||0.0004||3|0.0012|||85|
-|Foam Sheet(Head)|0.15|0.15|0.005||0.0225||6|0.135|||85|
+|Foam Sheet(Body)|0.4|0.125|0.007||0.0004|0.0650|3|0.0012|0.195||85|16.575
+|Foam Sheet(Head)|0.15|0.15|0.005||0.0225|0.0025|6|0.135|0.015||85|1.275
 |Acrylic Sheet|0.4|0.15|0.005|||1
 |Nylon Rod|0.18|||0.008|||1
-|L Clamp|0.0127|||||__||||153|
-|Nuts & Bolts||||||__||||__|
+|L Clamp|0.0127|||||1.4493|18||23.1888||153|3,547.88
+|L Clamp|0.0254|||||4.2625|6||25.575||153|3,912.975
+|Nuts & Bolts||||||__|||-||__|
