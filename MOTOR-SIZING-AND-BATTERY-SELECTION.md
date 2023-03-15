@@ -14,6 +14,7 @@ F=917.28N
 T=917.28*10
  =9172.8N cm
 T=9.172Nm²
+Dc motar with 60 rpm
 
 # Battery Sizing
 
