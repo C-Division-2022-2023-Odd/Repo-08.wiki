@@ -15,6 +15,13 @@ T=917.28*10
  =9172.8N cm
 T=9.172Nm²
 
+Gear Ratio
+
+Ratio=Teeth of driven gear /teeth of driver gear
+
+Ratio=38/15
+
+Ratio=2.53
 
 Dc motar with 60 rpm
 
