@@ -12,4 +12,4 @@
 
 
 
-we  used the form sheet in our project instade of using form sheet we use acrylic sheet   
+we  used the foam sheet in our project instead of using form sheet we use acrylic sheet   
